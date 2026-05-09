@@ -1,0 +1,41 @@
+@baseUrl = http://localhost:3000
+
+### Health check
+GET {{baseUrl}}/health
+
+###
+
+### Listar usuários (default 10)
+GET {{baseUrl}}/fake/users
+
+###
+
+### Listar 5 usuários
+GET {{baseUrl}}/fake/users?count=5
+
+###
+
+### count=0 → espera 400
+GET {{baseUrl}}/fake/users?count=0
+
+###
+
+### Listar 3 empresas
+GET {{baseUrl}}/fake/companies?count=3
+
+###
+
+### Listar 10 produtos
+GET {{baseUrl}}/fake/products?count=10
+
+###
+
+### Listar 5 endereços
+GET {{baseUrl}}/fake/addresses?count=5
+
+###
+
+### Rota inexistente → espera 404
+GET {{baseUrl}}/fake/xyz
+
+###
